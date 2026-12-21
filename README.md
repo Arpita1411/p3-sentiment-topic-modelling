@@ -14,7 +14,7 @@ streamlit run app.py
 ```
 
 ## Results
-_Add your real metrics here after running on the real dataset. (The `generate_synthetic_data.py` script only exists so the code can be tested; its numbers are not results.)_
+**Status:** The full pipeline runs end to end and is tested on a synthetic dataset (made by `generate_synthetic_data.py`), so the numbers from that run are not reported here. Results on the real Amazon Fine Food Reviews dataset will be added here; `run_on_colab.ipynb` reproduces them on a GPU.
 
 ## Notes
 - Train/test split happens **before** resampling/scaling to avoid data leakage.
