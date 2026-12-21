@@ -1,0 +1,10 @@
+transformers
+torch
+datasets
+scikit-learn
+bertopic
+umap-learn
+hdbscan
+streamlit
+pandas
+matplotlib
